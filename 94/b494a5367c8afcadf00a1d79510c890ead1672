@@ -1,0 +1,14 @@
+.github/scripts/draw.py
+  h_29c99e54af244d 39
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.5",
+  "base_commit_sha": "94b494a5367c8afcadf00a1d79510c890ead1672",
+  "prompts": {},
+  "humans": {
+    "h_29c99e54af244d": {
+      "author": "uynphm <uyen@claritycare.ai>"
+    }
+  }
+}
