@@ -69,8 +69,8 @@ def render_activity(stats: dict, c: dict) -> str:
     seen = set()
     for i, w in enumerate(weeks):  # a month label at the first week of every other month
         d = date.fromisoformat(w["start"])
-        if d.month % 2 == 0 and d.month not in seen and 0 < i < len(weeks) - 2:
-            seen.add(d.month)
+        if d.month % 2 == 0 and (d.year, d.month) not in seen and 0 < i < len(weeks) - 2:
+            seen.add((d.year, d.month))
             parts.append(f'<text x="{pts[i][0]:.1f}" y="{base + 18}" text-anchor="middle" class="d">{d.strftime("%b")}</text>')
     parts.append(
         f'<text x="{x0}" y="26"><tspan class="v">{stats["total"]:,} </tspan><tspan class="a">contributions</tspan></text>'
