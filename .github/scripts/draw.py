@@ -36,7 +36,7 @@ def svg(height: int, label: str, css: str, body: str) -> str:
     )
 
 
-RADAR_AXES = [("Commit", "commits"), ("Issue", "issues"), ("PullReq", "prs"), ("Review", "reviews"), ("Active days", "active_days")]
+RADAR_AXES = [("Commit", "commits"), ("Issue", "issues"), ("PR", "prs"), ("Review", "reviews"), ("Active days", "active_days")]
 RINGS = 3  # log scale, relative to the largest value, so the biggest axis reaches the edge
 
 
